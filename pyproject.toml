@@ -2,7 +2,7 @@
 requires = [
     # >=77 for the PEP 639 SPDX `license` string below.
     "setuptools>=77",
-    "versioneer[toml]==0.29",
+    "versioneer[toml]==0.30",
 ]
 build-backend = "setuptools.build_meta"
 
